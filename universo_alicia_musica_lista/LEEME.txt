@@ -1,0 +1,6 @@
+INSTRUCCIONES
+
+1. Abre index.html en tu navegador.
+2. La música ya está configurada como assets/mi-vida-entera.mp3.
+3. La foto ya está configurada como assets/nuestra-foto.jpeg.
+4. Presiona EXPLORAR: la historia inicia y la música entra 4 segundos después.
